@@ -57,7 +57,7 @@ def read_all_data(data_folder="АД Дудин"):
 	if not os.path.exists(data_folder):
 		print(f"Ошибка: папка '{data_folder}' не найдена!")
 		print("Доступные папки в текущей директории:")
-		for item in os.listdir('.'):
+		for item in os.listdir('..'):
 			if os.path.isdir(item):
 				print(f"  - {item}")
 		return []
